@@ -53,28 +53,25 @@ apresentados em uma tela específica.
 O aplicativo possui uma interface desenvolvida para facilitar a captura,
 seleção e análise de imagens de eletrocardiogramas.
 
-### 🏠 Tela inicial
+## 🏠 Tela inicial
 
-Interface principal do aplicativo, com opções para capturar uma imagem
-utilizando a câmera ou selecionar um arquivo da galeria.
+Interface principal do aplicativo, com opções para capturar uma imagem utilizando a câmera ou selecionar um arquivo da galeria.
 
-![Tela inicial do ECG Analysis App](docs/screenshots/tela-inicial.png)
+![Tela inicial do ECG Analysis App](src/screenshots/tel_inicial_app.png)
 
 ### 🖼️ Seleção e análise do eletrocardiograma
 
-Após selecionar uma imagem, o aplicativo apresenta uma pré-visualização
-antes de iniciar o processamento.
+Após selecionar uma imagem, o aplicativo apresenta uma pré-visualização antes de iniciar o processamento.
 
-![Seleção e análise do ECG](docs/screenshots/selecao-ecg.png)
+![Seleção e análise do ECG](src/screenshots/tela_envio_analise.png)
 
 ### 📊 Resultados da análise
 
-Após o processamento pelo backend e execução dos modelos de Deep
-Learning, os resultados são apresentados na tela do aplicativo,
-acompanhados das probabilidades estimadas.
+Após o processamento pelo backend e execução dos modelos de Deep Learning, os resultados são apresentados na tela do aplicativo, acompanhados das probabilidades estimadas.
 
-![Resultado da análise do ECG](docs/screenshots/resultado-analise.png)
+![Resultado da análise 1](src/screenshots/resultado1.png)
 
+![Resultado da análise 2](src/screenshots/resultado2.png)
 ---
 
 ## 🧰 Tecnologias utilizadas
