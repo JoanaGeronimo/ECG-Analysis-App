@@ -1,0 +1,55 @@
+<!-- Área principal da tela de resultados -->
+<ion-content class="tela">
+
+  <!-- Cabeçalho da página -->
+  <div class="header-resultado">
+
+    <!-- Logo do aplicativo -->
+    <img src="assets/img/coracao_ecg.png" class="logo"/>
+
+    <!-- Título da página -->
+    <h1>Resultado da Análise</h1>
+
+    <!-- Informação sobre o critério de apresentação dos resultados -->
+    <p>Probabilidades acima de 50%</p>
+
+  </div>
+
+  <!--
+    Verifica se a lista de resultados está vazia.
+    Caso não existam resultados acima do limite definido,
+    apresenta uma mensagem informativa ao usuário.
+  -->
+  @if (resultados.length === 0) {
+
+    <div class="card-vazio">
+      <p>Nenhuma anomalia significativa foi detectada. 🟢</p>
+    </div>
+
+  }
+
+  <!--
+    Percorre a lista de resultados recebida do backend.
+    Cada resultado é identificado pelo nome da anomalia.
+  -->
+  @for (r of resultados; track r.nome) {
+
+    <!-- Cartão individual para apresentar cada resultado -->
+    <div class="resultado-item">
+
+      <!-- Nome completo da anomalia -->
+      <span>{{ r.nome }}</span>
+
+      <!-- Probabilidade correspondente, apresentada em porcentagem -->
+      <strong>{{ r.prob }}%</strong>
+
+    </div>
+
+  }
+
+  <!-- Botão que retorna o usuário para a tela inicial -->
+  <button class="btn-voltar" (click)="router.navigate(['/home'])">
+    ← Voltar
+  </button>
+
+</ion-content>

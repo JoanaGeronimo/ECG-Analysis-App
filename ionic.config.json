@@ -1,0 +1,7 @@
+{
+  "name": "aplicativo_ECG",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

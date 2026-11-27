@@ -1,0 +1,82 @@
+/* ---------- CONFIGURAÇÃO GERAL DA TELA ---------- */
+
+/* Define a aparência da área principal da página */
+.tela {
+  --background: #f7fafc; /* Cor de fundo */
+  padding: 16px; /* Espaçamento interno */
+  font-family: 'Segoe UI', sans-serif; /* Família tipográfica utilizada */
+}
+
+
+/* ---------- HEADER ---------- */
+
+/* Organiza o cabeçalho da tela de resultados */
+.header-resultado {
+  text-align: center; /* Centraliza os elementos */
+  margin-top: 10px; /* Espaçamento superior */
+}
+
+/* Define o tamanho e o espaçamento da logo */
+.header-resultado .logo {
+  width: 65px; /* Largura da imagem */
+  margin-bottom: 10px; /* Espaçamento inferior */
+}
+
+/* Estilização do título da página */
+.header-resultado h1 {
+  font-size: 22px; /* Tamanho do texto */
+  font-weight: bold; /* Texto em negrito */
+  margin-bottom: 4px; /* Espaçamento inferior */
+}
+
+/* Estilização do texto informativo abaixo do título */
+.header-resultado p {
+  color: #777; /* Cor do texto */
+  margin-top: 0; /* Remove o espaçamento superior */
+  font-size: 14px; /* Tamanho da fonte */
+}
+
+
+/* ---------- RESULTADOS ---------- */
+
+/* Estilização dos cartões que apresentam as anomalias encontradas */
+.resultado-item {
+  background: white; /* Fundo branco */
+  padding: 14px; /* Espaçamento interno */
+  margin: 8px 0; /* Espaçamento vertical entre os cartões */
+  border-radius: 8px; /* Arredondamento das bordas */
+  display: flex; /* Utiliza Flexbox */
+  justify-content: space-between; /* Separa o nome e a probabilidade */
+  font-size: 16px; /* Tamanho do texto */
+  border-left: 4px solid #28a745; /* Borda lateral verde */
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.06); /* Sombra do cartão */
+}
+
+
+/* ---------- CARD SEM RESULTADOS ---------- */
+
+/* Estilização da mensagem apresentada quando não existem resultados */
+.card-vazio {
+  background: white; /* Fundo branco */
+  padding: 16px; /* Espaçamento interno */
+  text-align: center; /* Centraliza a mensagem */
+  border-radius: 8px; /* Arredondamento das bordas */
+  margin-top: 20px; /* Espaçamento superior */
+  font-size: 16px; /* Tamanho do texto */
+  color: #5a5a5a; /* Cor do texto */
+  border-left: 4px solid #2ecc71; /* Borda lateral verde */
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.06); /* Sombra do cartão */
+}
+
+
+/* ---------- BOTÃO VOLTAR (CORRIGIDO) ---------- */
+
+/* Define a aparência do botão de retorno à página inicial */
+.btn-voltar {
+  margin-top: 25px; /* Espaçamento superior */
+  margin-bottom: 15px; /* Espaçamento inferior */
+  --background: #007bff; /* Cor de fundo azul */
+  --color: white; /* Cor do texto */
+  --border-radius: 8px; /* Arredondamento das bordas */
+  font-weight: bold; /* Texto em negrito */
+}

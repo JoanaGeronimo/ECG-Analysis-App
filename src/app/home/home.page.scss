@@ -1,0 +1,133 @@
+/* ---------- CONFIGURAÇÃO GERAL DA TELA ---------- */
+
+/* Define a aparência e o posicionamento da área principal */
+.tela {
+    --background: #f5f7fa; /* Cor de fundo da tela */
+    padding: 24px; /* Espaçamento interno */
+    display: flex; /* Utiliza Flexbox para organização dos elementos */
+    flex-direction: column; /* Organiza os elementos verticalmente */
+    align-items: center; /* Centraliza os elementos horizontalmente */
+}
+
+
+/* ---------- HEADER ---------- */
+
+/* Organiza o cabeçalho da tela */
+.header {
+    text-align: center; /* Centraliza os textos */
+    margin-top: 20px; /* Espaçamento superior */
+    margin-bottom: 32px; /* Espaçamento inferior */
+}
+
+/* Estilização do título principal */
+.header h1 {
+    font-weight: 600; /* Define a espessura da fonte */
+    font-size: 22px; /* Define o tamanho do texto */
+    margin: 10px 0 4px; /* Define os espaçamentos do título */
+    color: #1d1d1d; /* Cor do texto */
+}
+
+/* Estilização do texto de orientação */
+.header p {
+    font-size: 14px; /* Tamanho da fonte */
+    color: #6c6c6c; /* Cor do texto */
+}
+
+
+/* ---------- BOTÕES ---------- */
+
+/* Configura os botões da área de ações */
+.acoes button {
+    width: 100%; /* Ocupa toda a largura disponível */
+    margin-bottom: 14px; /* Espaçamento entre os botões */
+    padding: 14px; /* Espaçamento interno */
+    font-size: 16px; /* Tamanho do texto */
+    font-weight: 600; /* Espessura da fonte */
+    border-radius: 14px; /* Arredondamento das bordas */
+    cursor: pointer; /* Altera o cursor ao passar sobre o botão */
+
+    display: flex; /* Utiliza Flexbox para alinhar o conteúdo */
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: center; /* Centraliza horizontalmente */
+    gap: 8px; /* Espaçamento entre o ícone e o texto */
+}
+
+/* Define o tamanho dos ícones dos botões */
+.btn-icone {
+    font-size: 20px;
+}
+
+
+/* ---------- BOTÃO PRINCIPAL ---------- */
+
+/* Estilização do botão para abrir a câmera */
+.btn-primario {
+    background: #e63946; /* Cor de fundo vermelha */
+    color: white; /* Cor do texto e do ícone */
+    border: none; /* Remove a borda */
+}
+
+/* Altera a cor do botão quando o cursor está sobre ele */
+.btn-primario:hover {
+    background: #c92b38;
+}
+
+
+/* ---------- BOTÃO SECUNDÁRIO ---------- */
+
+/* Estilização do botão para selecionar imagem da galeria */
+.btn-secundario {
+    background: transparent; /* Fundo transparente */
+    border: 2px solid #e63946; /* Borda vermelha */
+    color: #e63946; /* Cor do texto e do ícone */
+}
+
+/* Aplica um fundo levemente avermelhado ao passar o cursor */
+.btn-secundario:hover {
+    background: rgba(230,57,70,0.1);
+}
+
+
+/* ---------- BOTÃO ANALISAR ---------- */
+
+/* Estilização do botão que inicia o envio da imagem ao backend */
+.btn-analise {
+    width: 100%; /* Ocupa toda a largura disponível */
+    margin-top: 16px; /* Espaçamento acima do botão */
+    padding: 14px; /* Espaçamento interno */
+    background: #2ecc71; /* Fundo verde */
+    color: white; /* Texto branco */
+    border: none; /* Remove a borda */
+    border-radius: 14px; /* Arredondamento das bordas */
+    font-size: 16px; /* Tamanho do texto */
+    font-weight: 600; /* Espessura da fonte */
+    cursor: pointer; /* Indica que o elemento é clicável */
+}
+
+
+/* ---------- PREVIEW ---------- */
+
+/* Organiza a área de visualização da imagem selecionada */
+.preview-box {
+    margin-top: 24px; /* Espaçamento superior */
+    width: 100%; /* Ocupa toda a largura disponível */
+    text-align: center; /* Centraliza o conteúdo */
+}
+
+/* Configura a apresentação da imagem selecionada */
+.preview-img {
+    width: 100%; /* Ajusta a imagem à largura do contêiner */
+    border-radius: 12px; /* Arredonda os cantos da imagem */
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.12); /* Adiciona sombra */
+}
+
+
+/* ---------- LOGO ---------- */
+
+/* Define o tamanho e o posicionamento da logo */
+.logo {
+    width: 160px; /* Largura da imagem */
+    height: auto; /* Mantém a proporção original */
+    display: block; /* Define a imagem como elemento de bloco */
+    margin: 0 auto 16px; /* Centraliza e adiciona espaçamento inferior */
+}

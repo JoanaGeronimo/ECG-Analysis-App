@@ -1,0 +1,56 @@
+<!-- Área principal da tela do aplicativo -->
+<ion-content class="tela">
+
+  <!-- Cabeçalho com a logo, o título e a descrição do aplicativo -->
+  <div class="header">
+
+    <!-- Imagem da logo armazenada na pasta assets/img -->
+    <img src="assets/img/coracao_ecg.png" class="logo"/>
+
+    <!-- Nome do aplicativo -->
+    <h1>Analisador de ECG</h1>
+
+    <!-- Orientação apresentada ao usuário -->
+    <p>Envie uma foto do eletrocardiograma para análise automática</p>
+
+  </div>
+
+  <!-- Área que contém as opções para selecionar uma imagem -->
+  <div class="acoes">
+
+    <!-- Botão que abre a câmera do dispositivo -->
+    <button class="btn-primario" (click)="tirarFoto()">
+      <ion-icon name="camera-outline" class="btn-icone"></ion-icon>
+      Tirar Foto do ECG
+    </button>
+
+    <!-- Botão que permite selecionar uma imagem da galeria -->
+    <button class="btn-secundario" (click)="escolherImagem()">
+      <ion-icon name="image-outline" class="btn-icone"></ion-icon>
+      Carregar da Galeria
+    </button>
+
+  </div>
+
+  <!--
+    Verifica se existe uma imagem selecionada.
+    Caso exista, apresenta uma prévia da imagem e o botão para iniciar a análise.
+  -->
+  @if (imagemPreview) {
+
+    <!-- Área de visualização da imagem selecionada -->
+    <div class="preview-box">
+
+      <!-- Exibe a imagem utilizando o endereço armazenado em imagemPreview -->
+      <img [src]="imagemPreview" class="preview-img"/>
+
+      <!-- Botão responsável por enviar a imagem ao backend -->
+      <button class="btn-analise" (click)="enviarParaBackend()">
+        🔍 Analisar ECG
+      </button>
+
+    </div>
+
+  }
+
+</ion-content>
