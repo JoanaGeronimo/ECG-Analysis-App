@@ -1,23 +1,20 @@
-::: {align="center"}
-# ❤️ ECG Analysis App
+<div align="center">
 
-### Aplicativo móvel para análise de eletrocardiogramas com Inteligência Artificial
+<h1>❤️ ECG Analysis App</h1>
 
-```{=html}
-<p>
-```
-`<img src="https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white" alt="Ionic">`{=html}
-`<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">`{=html}
-`<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">`{=html}
-`<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">`{=html}
-`<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">`{=html}
-`<img src="https://img.shields.io/badge/Deep%20Learning-8A2BE2?style=for-the-badge" alt="Deep Learning">`{=html}
-```{=html}
-</p>
-```
-:::
+<h3>Aplicativo móvel para análise de eletrocardiogramas com Inteligência Artificial</h3>
 
-------------------------------------------------------------------------
+<img src="https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white" alt="Ionic">
+<img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/Deep%20Learning-8A2BE2?style=for-the-badge" alt="Deep Learning">
+
+</div>
+
+
+---
 
 ## 📌 Sobre o projeto
 
@@ -38,18 +35,18 @@ apresentados em uma tela específica.
 
 ### ✨ Principais funcionalidades
 
--   📷 Captura de imagens de ECG utilizando a câmera do dispositivo.
--   🖼️ Seleção de imagens de ECG diretamente da galeria.
--   🔍 Pré-visualização da imagem antes do envio.
--   🔗 Comunicação entre aplicativo e backend por meio de API REST.
--   🧩 Processamento e extração das derivações do eletrocardiograma.
--   🧠 Análise utilizando modelos de redes neurais convolucionais.
--   📊 Apresentação dos resultados e das probabilidades estimadas pelos
+- 📷 Captura de imagens de ECG utilizando a câmera do dispositivo.
+- 🖼️ Seleção de imagens de ECG diretamente da galeria.
+- 🔍 Pré-visualização da imagem antes do envio.
+- 🔗 Comunicação entre aplicativo e backend por meio de API REST.
+- 🧩 Processamento e extração das derivações do eletrocardiograma.
+- 🧠 Análise utilizando modelos de redes neurais convolucionais.
+- 📊 Apresentação dos resultados e das probabilidades estimadas pelos
     modelos.
--   🎯 Identificação de condições com resultados acima do limiar de 50%,
+- 🎯 Identificação de condições com resultados acima do limiar de 50%,
     conforme a implementação atual.
 
-------------------------------------------------------------------------
+---
 
 ## 📱 Demonstração do aplicativo
 
@@ -78,74 +75,48 @@ acompanhados das probabilidades estimadas.
 
 ![Resultado da análise do ECG](docs/screenshots/resultado-analise.png)
 
-------------------------------------------------------------------------
+---
 
 ## 🧰 Tecnologias utilizadas
 
 ### 💻 Frontend
 
-  -----------------------------------------------------------------------
-  Tecnologia                          Aplicação
-  ----------------------------------- -----------------------------------
-  Ionic Framework                     Desenvolvimento da interface do
-                                      aplicativo.
-
-  Angular                             Estruturação dos componentes,
-                                      páginas e navegação.
-
-  TypeScript                          Implementação da lógica do
-                                      frontend.
-
-  SCSS                                Estilização das interfaces.
-
-  Capacitor                           Integração entre a aplicação Ionic
-                                      e os recursos nativos do
-                                      dispositivo Android.
-  -----------------------------------------------------------------------
+| Tecnologia | Aplicação |
+|---|---|
+| Ionic Framework | Desenvolvimento da interface do aplicativo. |
+| Angular | Estruturação dos componentes, páginas e navegação. |
+| TypeScript | Implementação da lógica do frontend. |
+| SCSS | Estilização das interfaces. |
+| Capacitor | Integração entre a aplicação Ionic e os recursos nativos do dispositivo Android. |
 
 ### ⚙️ Backend
 
-  -----------------------------------------------------------------------
-  Tecnologia                          Aplicação
-  ----------------------------------- -----------------------------------
-  Python                              Linguagem utilizada no
-                                      processamento e na implementação da
-                                      inteligência artificial.
-
-  FastAPI                             Criação da API responsável pela
-                                      comunicação entre o aplicativo e os
-                                      modelos.
-
-  PyTorch                             Treinamento e execução dos modelos
-                                      de Deep Learning.
-
-  Torchvision                         Utilização de arquiteturas e
-                                      recursos de visão computacional.
-
-  OpenCV                              Processamento de imagens e extração
-                                      das derivações.
-
-  NumPy                               Operações numéricas e manipulação
-                                      de matrizes.
-  -----------------------------------------------------------------------
+| Tecnologia | Aplicação |
+|---|---|
+| Python | Linguagem utilizada no processamento e na implementação da inteligência artificial. |
+| FastAPI | Criação da API responsável pela comunicação entre o aplicativo e os modelos. |
+| PyTorch | Treinamento e execução dos modelos de Deep Learning. |
+| Torchvision | Utilização de arquiteturas e recursos de visão computacional. |
+| OpenCV | Processamento de imagens e extração das derivações. |
+| NumPy | Operações numéricas e manipulação de matrizes. |
 
 ### 🧠 Inteligência Artificial
 
--   Machine Learning.
--   Deep Learning.
--   Redes Neurais Convolucionais (CNN).
--   Arquitetura ResNet18.
--   Classificação de padrões em imagens de eletrocardiogramas.
+- Machine Learning.
+- Deep Learning.
+- Redes Neurais Convolucionais (CNN).
+- Arquitetura ResNet18.
+- Classificação de padrões em imagens de eletrocardiogramas.
 
 ### 🛠️ Infraestrutura e ferramentas
 
--   Git e GitHub para versionamento.
--   Visual Studio Code para desenvolvimento.
--   Android Studio para compilação e geração do APK.
--   ngrok para disponibilização temporária do backend durante os testes
+- Git e GitHub para versionamento.
+- Visual Studio Code para desenvolvimento.
+- Android Studio para compilação e geração do APK.
+- ngrok para disponibilização temporária do backend durante os testes
     externos.
 
-------------------------------------------------------------------------
+---
 
 ## 🏗️ Arquitetura da aplicação
 
@@ -173,26 +144,26 @@ inteligência artificial.
 11. 📊 O aplicativo apresenta os resultados na tela correspondente.
 
 
-------------------------------------------------------------------------
+---
 
 ## 📋 Pré-requisitos
 
 Para executar o projeto localmente, é necessário ter:
 
--   📦 Node.js e npm.
--   ⚡ Ionic CLI.
--   🐍 Python 3.
--   📥 pip.
--   🌿 Git.
--   💻 Visual Studio Code.
--   🤖 Android Studio, caso deseje compilar e executar a versão Android.
--   ☕ Java JDK compatível com a versão do Android Gradle Plugin
+- 📦 Node.js e npm.
+- ⚡ Ionic CLI.
+- 🐍 Python 3.
+- 📥 pip.
+- 🌿 Git.
+- 💻 Visual Studio Code.
+- 🤖 Android Studio, caso deseje compilar e executar a versão Android.
+- ☕ Java JDK compatível com a versão do Android Gradle Plugin
     utilizada pelo projeto.
 
 Também é necessário ter acesso aos arquivos dos modelos de inteligência
 artificial presentes no diretório `src/backend/models/`.
 
-------------------------------------------------------------------------
+---
 
 ## ⚙️ 1. Configuração e execução do backend
 
@@ -253,7 +224,7 @@ POST /analisar
 A documentação interativa do FastAPI permite verificar os endpoints
 disponíveis e realizar testes das requisições.
 
-------------------------------------------------------------------------
+---
 
 ## 🌐 2. Configuração e execução do frontend
 
@@ -298,7 +269,7 @@ http://localhost:8100
 
 A porta efetiva será informada no terminal.
 
-------------------------------------------------------------------------
+---
 
 ## 🔗 3. Integração entre frontend e backend
 
@@ -334,7 +305,7 @@ executado.
 > devem ser utilizados indiscriminadamente quando o aplicativo estiver
 > instalado em um celular e o backend estiver em outro computador.
 
-------------------------------------------------------------------------
+---
 
 ## 🚇 4. Utilização do ngrok
 
@@ -419,18 +390,18 @@ Com o backend e o ngrok ativos:
 
 ### ⚠️ Cuidados com o ngrok
 
--   O endereço gratuito pode mudar quando uma nova sessão é iniciada.
--   O computador precisa permanecer ligado.
--   O backend precisa continuar em execução.
--   O túnel precisa permanecer ativo durante os testes.
--   O endereço público permite alcançar o servidor exposto e deve ser
+- O endereço gratuito pode mudar quando uma nova sessão é iniciada.
+- O computador precisa permanecer ligado.
+- O backend precisa continuar em execução.
+- O túnel precisa permanecer ativo durante os testes.
+- O endereço público permite alcançar o servidor exposto e deve ser
     utilizado com cautela.
--   Não utilize o ngrok como substituto de uma infraestrutura de
+- Não utilize o ngrok como substituto de uma infraestrutura de
     produção.
--   Não envie exames reais identificáveis ou dados pessoais de pacientes
+- Não envie exames reais identificáveis ou dados pessoais de pacientes
     durante testes públicos.
 
-------------------------------------------------------------------------
+---
 
 ## 📲 5. Executar o aplicativo em um dispositivo Android
 
@@ -509,7 +480,7 @@ Studio.
 > FastAPI e o ngrok ativos e configure a URL pública correta no frontend
 > antes de compilar a aplicação.
 
-------------------------------------------------------------------------
+---
 
 ## 📦 6. Como gerar o APK
 
@@ -538,7 +509,7 @@ android/app/build/outputs/apk/debug/app-debug.apk
 ```
 
 Esse arquivo pode ser utilizado para testes em dispositivos Android.
-------------------------------------------------------------------------
+---
 
 ## 🐙 7. Versionamento e GitHub
 
@@ -570,31 +541,31 @@ Configure o ambiente Python do backend seguindo as instruções
 anteriores.
 
 
-------------------------------------------------------------------------
+---
 
 ## 🔐 8. Segurança e boas práticas
 
 Algumas práticas são importantes para manter o projeto seguro e
 facilitar sua manutenção:
 
--   🔑 Não publicar senhas, tokens ou credenciais.
--   🗝️ Não armazenar chaves privadas no repositório.
--   📄 Não publicar arquivos `.env` com informações sensíveis.
--   🧹 Manter os arquivos temporários e caches fora do versionamento.
--   🏥 Não disponibilizar exames identificáveis de pacientes.
--   🛡️ Restringir o acesso ao backend quando utilizado fora de um
+- 🔑 Não publicar senhas, tokens ou credenciais.
+- 🗝️ Não armazenar chaves privadas no repositório.
+- 📄 Não publicar arquivos `.env` com informações sensíveis.
+- 🧹 Manter os arquivos temporários e caches fora do versionamento.
+- 🏥 Não disponibilizar exames identificáveis de pacientes.
+- 🛡️ Restringir o acesso ao backend quando utilizado fora de um
     ambiente local.
--   🌐 Configurar adequadamente o CORS em ambientes de produção.
--   🔒 Utilizar HTTPS em ambientes externos.
--   📥 Validar os arquivos enviados pela API.
--   🚫 Evitar expor endpoints de processamento sem controles de acesso
+- 🌐 Configurar adequadamente o CORS em ambientes de produção.
+- 🔒 Utilizar HTTPS em ambientes externos.
+- 📥 Validar os arquivos enviados pela API.
+- 🚫 Evitar expor endpoints de processamento sem controles de acesso
     quando houver dados sensíveis.
 
 O uso de ngrok é destinado à comunicação temporária durante
 desenvolvimento e testes, não sendo uma solução completa de hospedagem
 ou segurança para produção.
 
-------------------------------------------------------------------------
+---
 
 ## ⚕️ 9. Limitações e considerações
 
@@ -611,24 +582,24 @@ O desempenho dos modelos depende da qualidade das imagens, do
 processamento realizado e das características dos dados utilizados no
 desenvolvimento e treinamento.
 
-------------------------------------------------------------------------
+---
 
 ## 🚀 10. Possíveis evoluções
 
 Como possibilidades de evolução do projeto, podem ser explorados:
 
--   🧩 Aprimoramento do processamento das imagens.
--   🧠 Avaliação comparativa entre arquiteturas de Deep Learning.
--   🎨 Melhoria da interface e da experiência do usuário.
--   🧪 Implementação de testes automatizados.
--   🐳 Containerização do backend com Docker.
--   ☁️ Implantação do backend em ambiente de nuvem.
--   🔐 Implementação de autenticação e controle de acesso.
--   📈 Monitoramento e observabilidade da aplicação.
--   📚 Ampliação da documentação técnica.
--   🔬 Validação dos modelos em bases de dados independentes.
+- 🧩 Aprimoramento do processamento das imagens.
+- 🧠 Avaliação comparativa entre arquiteturas de Deep Learning.
+- 🎨 Melhoria da interface e da experiência do usuário.
+- 🧪 Implementação de testes automatizados.
+- 🐳 Containerização do backend com Docker.
+- ☁️ Implantação do backend em ambiente de nuvem.
+- 🔐 Implementação de autenticação e controle de acesso.
+- 📈 Monitoramento e observabilidade da aplicação.
+- 📚 Ampliação da documentação técnica.
+- 🔬 Validação dos modelos em bases de dados independentes.
 
-------------------------------------------------------------------------
+---
 
 ## 👩‍💻 Autoria
 Joana Alessandra Rodrigues Horta Geronimo
@@ -638,11 +609,12 @@ Projeto desenvolvido como Trabalho de Conclusão de Curso em Ciência da Computa
 **🔗 Repositório:**
 [JoanaGeronimo/ECG-Analysis-App](https://github.com/JoanaGeronimo/ECG-Analysis-App)
 
-------------------------------------------------------------------------
+---
 
-::: {align="center"}
+<div align="center">
+
 ❤️ **ECG Analysis App**
 
 *Inteligência Artificial aplicada à análise de eletrocardiogramas.*
 
-:::
+</div>
