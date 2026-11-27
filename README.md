@@ -175,44 +175,6 @@ inteligência artificial.
 
 ------------------------------------------------------------------------
 
-### 🗃️ Principais arquivos do backend
-
-  -----------------------------------------------------------------------
-  Arquivo ou diretório                Responsabilidade
-  ----------------------------------- -----------------------------------
-  `main.py`                           Inicialização do FastAPI,
-                                      recebimento das imagens,
-                                      processamento e execução dos
-                                      modelos.
-
-  `extrator.py`                       Extração das derivações do
-                                      eletrocardiograma.
-
-  `grade.py`                          Implementação alternativa de
-                                      processamento e recorte por grade.
-
-  `gerar_templates.py`                Geração dos recortes utilizados
-                                      como templates de referência.
-
-  `anomalias.py`                      Informações e configurações
-                                      relacionadas às condições
-                                      analisadas.
-
-  `nomes_completos.py`                Associação dos códigos das
-                                      condições aos respectivos nomes.
-
-  `models/`                           Armazenamento dos modelos treinados
-                                      em formato `.pth`.
-
-  `templates/`                        Imagens de referência utilizadas no
-                                      processo de extração.
-
-  `requirements.txt`                  Lista de dependências Python
-                                      utilizadas pelo backend.
-  -----------------------------------------------------------------------
-
-------------------------------------------------------------------------
-
 ## 📋 Pré-requisitos
 
 Para executar o projeto localmente, é necessário ter:
