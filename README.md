@@ -175,22 +175,7 @@ No terminal, entre na raiz do projeto e execute:
 cd src/backend
 ```
 
-### 1.2. 🧪 Criar e ativar um ambiente virtual
-
-É recomendável utilizar um ambiente virtual para isolar as dependências
-Python do projeto.
-
-``` powershell
-python -m venv venv
-```
-
-Ative o ambiente virtual no Windows:
-
-``` powershell
-.\venv\Scripts\Activate.ps1
-```
-
-### 1.3. ▶️ Iniciar o servidor FastAPI
+### 1.2. ▶️ Iniciar o servidor FastAPI
 
 Ainda dentro de `src/backend`, execute:
 
@@ -210,7 +195,7 @@ A documentação interativa da API poderá ser acessada em:
 http://127.0.0.1:8000/docs
 ```
 
-### 1.4. 🔌 Endpoint de análise
+### 1.3. 🔌 Endpoint de análise
 
 O endpoint utilizado pelo aplicativo para enviar a imagem é:
 
